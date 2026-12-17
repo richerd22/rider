@@ -1,0 +1,37 @@
+[
+ {
+  "q": "What is the difference between a stage plot and an input list?",
+  "a": "The stage plot is a drawing of where people, instruments, risers and power sit on stage. The input list is the numbered list of every channel the mixing desk must handle, with mic, DI and stand for each.",
+  "section": "tech"
+ },
+ {
+  "q": "Why do sound engineers ask for a specific mixing console?",
+  "a": "Their mix is saved as a show file that can be loaded onto a similar console at each venue, so the engineer doesn't have to carry the desk.",
+  "section": "tech"
+ },
+ {
+  "q": "What does three-phase power mean on a venue spec?",
+  "a": "Commercial power delivered on three phases offset by 120 degrees, about 120 volts per phase to ground and 208 volts between phases in North America. Venues list it in total amps, such as a 200-amp three-phase service with camlock tie-ins.",
+  "section": "tech"
+ },
+ {
+  "q": "How many stagehands does a load-in need?",
+  "a": "It depends on the show. Published riders range from two hands for a small live electronic act to six to eight for a touring band, and union houses may set loader counts by truck size.",
+  "section": "tech"
+ },
+ {
+  "q": "What is the standard DJ booth setup?",
+  "a": "Published club riders typically ask for three or four networked CDJs, one named mixer such as a DJM-A9, DJM-V10 or Xone:92, booth monitors the DJ controls, and a flat table of about 90 cm.",
+  "section": "dj"
+ },
+ {
+  "q": "Why do DJ riders mention firmware?",
+  "a": "CDJs read USB libraries through their firmware, and updates can change behavior. In November 2025 Pioneer DJ paused a CDJ-3000 update after reports of playlists not displaying.",
+  "section": "dj"
+ },
+ {
+  "q": "What is Pro DJ Link?",
+  "a": "The network that links compatible players and mixers over LAN cable so they can share one USB library and sync. It supports up to six players through a switching hub, or four if any player predates 2019.",
+  "section": "dj"
+ }
+]

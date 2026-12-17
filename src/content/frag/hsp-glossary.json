@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Hospitality rider",
+  "definition": "The part of an artist's contract listing offstage requests - dressing rooms, food, drink, towels, guest list - that the promoter or venue supplies.",
+  "section": "hospitality",
+  "source_url": "https://www.musicnsw.com/resources/hospitality-rider-template"
+ },
+ {
+  "term": "Green room",
+  "definition": "A shared offstage lounge where performers relax and get ready before a show.",
+  "section": "hospitality",
+  "source_url": "https://www.backstage.com/magazine/article/what-is-a-green-room-77433/"
+ },
+ {
+  "term": "Buyout",
+  "definition": "Cash given instead of a service or product the promoter would normally provide, most often a meal.",
+  "section": "hospitality",
+  "source_url": "https://www.daysheets.com/glossary/buyout-touring"
+ },
+ {
+  "term": "Per diem",
+  "definition": "A fixed daily cash allowance for touring personnel to cover meals and incidentals.",
+  "section": "hospitality",
+  "source_url": "https://www.daysheets.com/glossary/per-diem"
+ },
+ {
+  "term": "Guest list",
+  "definition": "The complimentary tickets or names an act is allowed per show, set in the contract and confirmed in the advance.",
+  "section": "hospitality",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "term": "Laminate",
+  "definition": "A plastic backstage pass on a lanyard; the top tier, all-access, goes anywhere at any time.",
+  "section": "hospitality",
+  "source_url": "https://globalnews.ca/news/11157737/backstage-passes-how-they-work"
+ },
+ {
+  "term": "Bus stock",
+  "definition": "Drinks and nonperishable snacks supplied for the tour bus, often listed in the rider.",
+  "section": "hospitality",
+  "source_url": "https://www.thecurrent.org/feature/2015/08/06/the-sensational-world-of-band-riders-and-the-not-so-glamorous-reality"
+ },
+ {
+  "term": "Advance",
+  "definition": "The pre-show communication with the promoter and venue that confirms schedule, production, hospitality, travel and settlement details.",
+  "section": "advance",
+  "source_url": "https://www.daysheets.com/glossary/advancing"
+ },
+ {
+  "term": "Production advance",
+  "definition": "The technical side of advancing a show, run by the production manager with the venue's technical staff.",
+  "section": "advance",
+  "source_url": "https://www.daysheets.com/glossary/production-advance"
+ },
+ {
+  "term": "Venue advance",
+  "definition": "The tour manager's side of advancing: hospitality, travel, schedule, settlement terms and logistics, worked out with the promoter rep.",
+  "section": "advance",
+  "source_url": "https://www.daysheets.com/glossary/production-advance"
+ },
+ {
+  "term": "Day sheet",
+  "definition": "The daily schedule shared with a touring party: travel calls, venue details, schedule, meal times, hotels and contacts.",
+  "section": "advance",
+  "source_url": "https://www.daysheets.com/glossary/day-sheet"
+ },
+ {
+  "term": "Settlement",
+  "definition": "The end-of-night accounting between promoter and tour manager that turns the deal into actual figures and pays the artist.",
+  "section": "advance",
+  "source_url": "https://prism.fm/blog/venue-insights/concert-venue-settlement-best-practices/"
+ },
+ {
+  "term": "Float",
+  "definition": "The tour's cash on hand; on bigger tours the tour accountant settles the shows and the floats.",
+  "section": "advance",
+  "source_url": "https://www.npr.org/sections/therecord/2011/02/04/133464328/doing-it-live-tour-manager-mike-rosenthal"
+ },
+ {
+  "term": "House nut",
+  "definition": "A show's fixed costs, such as venue rental, base security, technical staff, insurance, box office labor and hospitality, which stay the same however many tickets sell.",
+  "section": "money",
+  "source_url": "https://prism.fm/blog/venue-insights/tips-on-building-concert-budget-template/"
+ },
+ {
+  "term": "Versus deal",
+  "definition": "A deal where the artist receives the greater of a guarantee or a percentage of net box office receipts.",
+  "section": "money",
+  "source_url": "https://prism.fm/blog/venue-insights/tips-on-building-concert-budget-template/"
+ },
+ {
+  "term": "Split point",
+  "definition": "Fixed expenses plus variable expenses plus promoter profit. Above it, the artist's percentage applies.",
+  "section": "money",
+  "source_url": "https://intercom.help/prism-fm/en/articles/3918410-glossary-offer-calculations-figures"
+ },
+ {
+  "term": "Show expenses",
+  "definition": "Costs tied to one show, such as stagehands, security, advertising and rent, paid by the promoter and deducted before the artist's share.",
+  "section": "money",
+  "source_url": "https://www.ernieball.com/blog/how-to/band-to-business-show-expenses"
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "name": "CDJ-3000X",
+  "maker": "AlphaTheta (Pioneer DJ)",
+  "kind": "DJ player",
+  "why": "AlphaTheta's 2025 player, with built-in Wi-Fi, a LAN port for Pro DJ Link and an included locking power cable.",
+  "source_url": "https://alphatheta.com/en/product/player/cdj-3000x/black/"
+ },
+ {
+  "name": "CDJ-3000",
+  "maker": "Pioneer DJ",
+  "kind": "DJ player",
+  "why": "Named on Electric Indigo's 2024 rider, four linked by LAN cable, with the CDJ-2000NXS2 as the fallback.",
+  "source_url": "https://media-loca.com/wp-content/uploads/2019/10/ElectricIndigo-DJ-techrider-2024.pdf"
+ },
+ {
+  "name": "CDJ-2000NXS2",
+  "maker": "Pioneer DJ",
+  "kind": "DJ player",
+  "why": "Required, with \"STRICTLY NO OTHERS,\" on DVS1's 2019 festival rider; accepted as a fallback on others.",
+  "source_url": "https://triangleagency.com/wp-content/uploads/2019/04/DVS1_TechRider_Full_2019_FESTIVAL.pdf"
+ },
+ {
+  "name": "DJM-A9",
+  "maker": "Pioneer DJ",
+  "kind": "DJ mixer",
+  "why": "Four-channel successor to the DJM-900NXS2, billed by its maker as raising \"the bar for club standard mixers.\"",
+  "source_url": "https://www.pioneerdj.com/en-us/news/2023/djm-a9-4-channel-professional-dj-mixer/"
+ },
+ {
+  "name": "DJM-V10",
+  "maker": "Pioneer DJ",
+  "kind": "DJ mixer",
+  "why": "Frank Verstraeten's rider asks for a DJM-V10 or V10-LF fed by digital RCA cables from the CDJs.",
+  "source_url": "https://stagent.store01.buckets.infrapod.nl/23409/01JZ5SB3RSE3NHCGAX2N797WQX.pdf"
+ },
+ {
+  "name": "DJM-900NXS2",
+  "maker": "Pioneer DJ",
+  "kind": "DJ mixer",
+  "why": "The four-channel mixer the DJM-A9 replaced.",
+  "source_url": "https://www.pioneerdj.com/en-us/news/2023/djm-a9-4-channel-professional-dj-mixer/"
+ },
+ {
+  "name": "euphonia",
+  "maker": "AlphaTheta",
+  "kind": "DJ mixer",
+  "why": "AlphaTheta's first rotary unit; all its sound passes through a transformer circuit co-designed with Rupert Neve Designs.",
+  "source_url": "https://alphatheta.com/en/information/meet-the-euphonia-professional-rotary-mixer/"
+ },
+ {
+  "name": "Xone:92",
+  "maker": "Allen & Heath",
+  "kind": "DJ mixer",
+  "why": "DVS1's earlier rider asks for it with \"STRICTLY NO OTHERS\" alongside two Technics 1200 MK5G turntables.",
+  "source_url": "https://triangleagency.com/wp-content/uploads/2016/04/dvs1_techrider.pdf"
+ },
+ {
+  "name": "Xone:96",
+  "maker": "Allen & Heath",
+  "kind": "DJ mixer",
+  "why": "Required, with \"STRICTLY NO OTHERS,\" on DVS1's 2019 festival rider.",
+  "source_url": "https://triangleagency.com/wp-content/uploads/2019/04/DVS1_TechRider_Full_2019_FESTIVAL.pdf"
+ },
+ {
+  "name": "MP2015",
+  "maker": "Rane",
+  "kind": "DJ mixer",
+  "why": "First choice on Manik's 2017/18 rider, with an Xone:92 or DJM-900 Nexus as alternatives.",
+  "source_url": "https://www.bpitch.de/wp-content/uploads/2016/09/MANIK-Rider-201718.pdf"
+ },
+ {
+  "name": "1620",
+  "maker": "UREI",
+  "kind": "DJ mixer",
+  "why": "Rotary club mixer; 3 Dollar Bill in Brooklyn offers an upgraded one as an optional rental by request.",
+  "source_url": "https://www.3dollarbillbk.com/s/3-Dollar-Bill-Tech-Specs.pdf"
+ },
+ {
+  "name": "SL-1200MK7",
+  "maker": "Technics",
+  "kind": "turntable",
+  "why": "Current version of the SL-1200 DJ turntable, built around a coreless direct-drive motor for stable rotation.",
+  "source_url": "https://technics.com/uk/products/dj-series/sl-1200mk7.html"
+ },
+ {
+  "name": "PLX-1000",
+  "maker": "Pioneer DJ",
+  "kind": "turntable",
+  "why": "High-torque direct-drive turntable with a classic DJ layout, \"precision engineered for the booth.\"",
+  "source_url": "https://www.pioneerdj.com/en-us/news/2014/plx-1000/"
+ },
+ {
+  "name": "Concorde (DJ cartridge)",
+  "maker": "Ortofon",
+  "kind": "turntable",
+  "why": "The cartridge Mieko Suzuki's rider specifies on the SL1200.",
+  "source_url": "https://media-loca.com/wp-content/uploads/2019/10/MS_Techrider_Hybrid.pdf"
+ },
+ {
+  "name": "SD12",
+  "maker": "DiGiCo",
+  "kind": "console",
+  "why": "The front-of-house desk on Brooklyn Bowl's published tech advance.",
+  "source_url": "https://www.brooklynbowl.com/assets/doc/Brooklyn-Bowl-Tech-Advance-01_2022-8bf8445566.pdf"
+ },
+ {
+  "name": "VENUE S6L",
+  "maker": "Avid",
+  "kind": "console",
+  "why": "Accepted, with the Avantis, as the local monitor desk on Little River Band's 2026 fly dates.",
+  "source_url": "https://reallittleriverband.com/wp-content/uploads/2026/02/4-LRB-Production-Rider-2026.pdf"
+ },
+ {
+  "name": "Avantis",
+  "maker": "Allen & Heath",
+  "kind": "console",
+  "why": "64-channel mixer platform; Little River Band carries one for monitors on bus dates.",
+  "source_url": "https://www.allen-heath.com/hardware/avantis/"
+ },
+ {
+  "name": "PRO2",
+  "maker": "Midas",
+  "kind": "console",
+  "why": "Floyd Nation's rider lists its own Midas PRO2 for monitors and a PRO X at front of house.",
+  "source_url": "https://www.paradiseartists.com/wp-content/uploads/2024/04/floyd-nation-tech-rider.pdf"
+ },
+ {
+  "name": "SM58",
+  "maker": "Shure",
+  "kind": "microphone",
+  "why": "Listed as the vocal mic, \"SM58 oder vergleichbar\" (or comparable), for all four singers on a December 2026 band rider.",
+  "source_url": "https://irp.cdn-website.com/a8549d2e/files/uploaded/Techrider_2026.pdf"
+ },
+ {
+  "name": "Beta 91A",
+  "maker": "Shure",
+  "kind": "microphone",
+  "why": "A flat boundary mic made for kick drum; built into the kick on a December 2026 band rider.",
+  "source_url": "https://www.shure.com/en-GB/products/microphones/beta_91a"
+ },
+ {
+  "name": "PSM 1000",
+  "maker": "Shure",
+  "kind": "in-ear system",
+  "why": "Full-rack dual-channel in-ear transmitter in a touring-grade, all-metal chassis with diversity bodypacks; now marked discontinued.",
+  "source_url": "https://www.shure.com/en-GB/products/in-ear-monitoring/psm1000"
+ },
+ {
+  "name": "Kara",
+  "maker": "L-Acoustics",
+  "kind": "monitor",
+  "why": "Frank Verstraeten's rider names an L-Acoustics Kara system for booth monitors aimed at the DJ at ear level.",
+  "source_url": "https://stagent.store01.buckets.infrapod.nl/23409/01JZ5SB3RSE3NHCGAX2N797WQX.pdf"
+ },
+ {
+  "name": "XY-152 booth monitor",
+  "maker": "Pioneer Pro Audio",
+  "kind": "monitor",
+  "why": "Full-range DJ monitors with an XY-218 sub in 3 Dollar Bill's booth.",
+  "source_url": "https://www.3dollarbillbk.com/s/3-Dollar-Bill-Tech-Specs.pdf"
+ },
+ {
+  "name": "SVT-CL",
+  "maker": "Ampeg",
+  "kind": "backline",
+  "why": "An SVT CL head and SVT 8x10 cab sit on a published venue backline inventory.",
+  "source_url": "https://www.thisismetropolis.com/wp-content/uploads/2026/03/Backline-Specs.pdf-3.pdf"
+ },
+ {
+  "name": "'65 Twin Reverb",
+  "maker": "Fender",
+  "kind": "backline",
+  "why": "Guitar combo stocked three deep on the McCallum Theatre's 2025 backline sheet.",
+  "source_url": "https://www.mccallumtheatre.org/app/uploads/2025/10/BACKLINE-SPECIFICATIONS-2025-2.pdf"
+ },
+ {
+  "name": "Source Four",
+  "maker": "ETC",
+  "kind": "lighting",
+  "why": "Little River Band's downstage truss starts with 10 Source Four ellipsoidals.",
+  "source_url": "https://reallittleriverband.com/wp-content/uploads/2026/02/4-LRB-Production-Rider-2026.pdf"
+ },
+ {
+  "name": "Clear-Com beltpack",
+  "maker": "Clear-Com",
+  "kind": "other",
+  "why": "Intercom belt packs Little River Band asks for at the FOH lighting, dimmer, spotlight and house light positions, with a spare.",
+  "source_url": "https://reallittleriverband.com/wp-content/uploads/2026/02/4-LRB-Production-Rider-2026.pdf"
+ }
+]

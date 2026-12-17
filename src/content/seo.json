@@ -1,0 +1,80 @@
+{
+ "title": "The Rider: what's really in an artist rider - tech riders, hospitality riders, DJ booth specs, the brown M&Ms and famous requests",
+ "description": "An independent, cited field guide to the artist rider: what a rider is, Van Halen's brown M&Ms, tech riders and stage plots, DJ booth specs, hospitality and green rooms, advancing a show, who pays, famous requests, and the new inclusion and sustainability riders.",
+ "paths": [
+  {
+   "who": "Booking your first show",
+   "title": "The basics",
+   "blurb": "What a rider is, what goes in it and how a show gets advanced.",
+   "slugs": [
+    "basics",
+    "tech",
+    "advance"
+   ]
+  },
+  {
+   "who": "Behind the decks",
+   "title": "The booth",
+   "blurb": "DJ riders, booth specs and what venues actually have.",
+   "slugs": [
+    "dj",
+    "venues",
+    "tech"
+   ]
+  },
+  {
+   "who": "Running the room",
+   "title": "The promoter",
+   "blurb": "Hospitality, buyouts and who pays for the towels.",
+   "slugs": [
+    "hospitality",
+    "money",
+    "new"
+   ]
+  },
+  {
+   "who": "Here for the stories",
+   "title": "The bowl of M&Ms",
+   "blurb": "The history and the famous requests.",
+   "slugs": [
+    "history",
+    "famous",
+    "new"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is an artist rider?",
+   "a": "The part of a performance contract where the artist lists what's needed to do the show: technical gear, staging, power, dressing rooms, food, travel and guests. It's attached behind the face page, which carries the date, venue and fee."
+  },
+  {
+   "q": "Why did Van Halen ban brown M&M's?",
+   "a": "The 1982 rider lists \"M & M's (WARNING: ABSOLUTELY NO BROWN ONES)\" under Munchies. David Lee Roth said it was a test: brown M&M's in the bowl meant the promoter might not have read the technical pages either."
+  },
+  {
+   "q": "What's the difference between a tech rider and a hospitality rider?",
+   "a": "The tech rider covers the show itself: stage plot, input list, monitors, desks, PA, power and crew. The hospitality rider covers everything offstage: dressing rooms, meals, drinks, guest lists, hotels and rides."
+  },
+  {
+   "q": "What goes on a DJ rider?",
+   "a": "The players, the mixer, how they're networked, booth monitors, table height and what's allowed near the decks. Published club riders usually name Pioneer DJ or AlphaTheta CDJs and one mixer, sometimes a rotary."
+  },
+  {
+   "q": "Who pays for the rider?",
+   "a": "The promoter or venue buys what it lists, but the cost goes into the show's expenses, so on a percentage deal the artist effectively shares it. General information only, not financial or legal advice."
+  },
+  {
+   "q": "What is advancing a show?",
+   "a": "The calls and emails between the touring party and the promoter and venue before show day, settling times, tech, hospitality and money. It ends with the day sheet and, after the show, the settlement."
+  },
+  {
+   "q": "What is an inclusion rider?",
+   "a": "A clause a performer adds to their own contract asking for diverse casting and hiring on the production they join."
+  },
+  {
+   "q": "Are famous rider requests real?",
+   "a": "Many come from real leaked or published riders, but some of the most repeated stories were denied or never confirmed, and several famous lines were tour managers' jokes."
+  }
+ ]
+}

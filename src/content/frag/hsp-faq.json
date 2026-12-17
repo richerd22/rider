@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is a hospitality rider?",
+  "a": "It is the part of an artist's contract that lists offstage needs: dressing rooms, meals, drinks, towels, guest list, and often hotels and ground transport. The promoter or venue supplies them.",
+  "section": "hospitality"
+ },
+ {
+  "q": "What is a meal buyout?",
+  "a": "Cash given to the touring party instead of a catered meal, so they eat out. A typical figure is $15 to $25 a head, and published riders name their own rates, such as $35 or $50.",
+  "section": "hospitality"
+ },
+ {
+  "q": "What is the difference between a green room and a dressing room?",
+  "a": "A green room is a shared offstage lounge where performers relax and get ready. A dressing room is the act's own space, and the rider sets how many there are and what goes in them.",
+  "section": "hospitality"
+ },
+ {
+  "q": "What does advancing a show mean?",
+  "a": "It is the pre-show back-and-forth between the touring party and the promoter and venue to confirm times, production, hospitality, travel and money. The tour manager and production manager usually run it in parallel.",
+  "section": "advance"
+ },
+ {
+  "q": "What is a day sheet?",
+  "a": "The daily schedule shared with a touring party, with travel calls, venue details, load-in, soundcheck, doors, set times, curfew, meal times, hotels and contacts.",
+  "section": "advance"
+ },
+ {
+  "q": "What happens at settlement?",
+  "a": "After the show, the promoter and the tour manager go through the box office, expenses and receipts, work out what the artist is owed, and pay it.",
+  "section": "advance"
+ },
+ {
+  "q": "Who pays for a band's rider?",
+  "a": "The promoter or venue buys the items, but they usually count as show expenses. On a deal with a percentage, a bigger rider can mean a smaller payout for the artist.",
+  "section": "money"
+ },
+ {
+  "q": "Are per diems part of the rider?",
+  "a": "It depends on the contract. Per diems are often paid from the tour's own budget, but some riders ask the promoter to pay a daily meal allowance.",
+  "section": "money"
+ }
+]

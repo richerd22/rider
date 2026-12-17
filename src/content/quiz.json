@@ -1,0 +1,218 @@
+[
+ {
+  "q": "In a performance contract, what is the page that carries the date, the venue, the set length and the fee?",
+  "options": [
+   "The day sheet",
+   "The face page",
+   "The stage plot",
+   "The settlement"
+  ],
+  "answer": 1,
+  "why": "The face page holds the show's basic terms and the money; the rider is attached behind it.",
+  "section": "basics"
+ },
+ {
+  "q": "Where does the brown M&M's line sit in Van Halen's 1982 rider?",
+  "options": [
+   "Under \"Security\"",
+   "Under \"Dressing room\"",
+   "Under \"Munchies\"",
+   "On the cover page"
+  ],
+  "answer": 2,
+  "why": "Page 8 lists \"M & M's (WARNING: ABSOLUTELY NO BROWN ONES)\" in the Munchies section.",
+  "section": "history"
+ },
+ {
+  "q": "What did David Lee Roth say the brown M&M's clause was for?",
+  "options": [
+   "A sponsor deal",
+   "An allergy",
+   "A check that the promoter had read the technical pages",
+   "A joke for the crew"
+  ],
+  "answer": 2,
+  "why": "Roth described it as a tripwire: brown M&M's in the bowl meant the rest of the rider might not have been read either.",
+  "section": "history"
+ },
+ {
+  "q": "What does a tech rider's input list number?",
+  "options": [
+   "Every crew member",
+   "Every signal the mixing desk has to handle",
+   "Every song in the set",
+   "Every power circuit"
+  ],
+  "answer": 1,
+  "why": "Each channel gets a number, a name, a preferred mic or DI box and any processing.",
+  "section": "tech"
+ },
+ {
+  "q": "What is a camlock?",
+  "options": [
+   "A heavy connector where touring cable meets building power",
+   "A lock on a road case",
+   "A camera mount",
+   "A DJ mixer filter"
+  ],
+  "answer": 0,
+  "why": "Venues list camlock tie-ins as the place touring power plugs into the building.",
+  "section": "tech"
+ },
+ {
+  "q": "On a DJ rider, what kind of mixer controls volume with knobs instead of faders?",
+  "options": [
+   "A rotary mixer",
+   "A crossfader",
+   "A splitter",
+   "A DI box"
+  ],
+  "answer": 0,
+  "why": "Rotary mixers like the Rane MP2015 and AlphaTheta's euphonia use knobs, and some riders ask for them by name.",
+  "section": "dj"
+ },
+ {
+  "q": "Who wrote the 2006 Iggy and the Stooges rider that The Smoking Gun posted?",
+  "options": [
+   "Iggy Pop",
+   "A promoter",
+   "Roadie Jos Grain",
+   "The band's lawyer"
+  ],
+  "answer": 2,
+  "why": "Grain wrote it; by the 2012 version he was the stage manager.",
+  "section": "famous"
+ },
+ {
+  "q": "What happened if a promoter misspelled Stevie Ray Vaughan's name on marketing materials?",
+  "options": [
+   "The show was canceled",
+   "The promoter paid the hotel bill for the whole band and crew",
+   "The fee doubled",
+   "Nothing, it was a joke"
+  ],
+  "answer": 1,
+  "why": "Alex Hodges wrote that clause in because the name was so often printed \"Vaughn.\"",
+  "section": "famous"
+ },
+ {
+  "q": "What did Mariah Carey say about the story that she requested 20 white kittens and 100 white doves?",
+  "options": [
+   "It was true",
+   "It was an \"absolute lie\"",
+   "It was a test like Van Halen's",
+   "She never commented"
+  ],
+  "answer": 1,
+  "why": "She told The Guardian it was an \"absolute lie.\"",
+  "section": "famous"
+ },
+ {
+  "q": "What is the difference between a green room and a dressing room?",
+  "options": [
+   "They are the same thing",
+   "A green room is a shared offstage lounge; a dressing room is the act's own space",
+   "A green room is outdoors",
+   "A dressing room is for the crew only"
+  ],
+  "answer": 1,
+  "why": "Performers share the green room to relax and get ready; the dressing room belongs to one act.",
+  "section": "hospitality"
+ },
+ {
+  "q": "What does Rock and Wrap It Up! do with a show's hospitality?",
+  "options": [
+   "Recycles the stage set",
+   "Collects leftover food for shelters and soup kitchens",
+   "Wraps merch",
+   "Books catering"
+  ],
+  "answer": 1,
+  "why": "It began collecting concert leftovers in 1991 and offers contract language sending edible leftovers to local shelters.",
+  "section": "hospitality"
+ },
+ {
+  "q": "Which document does everyone on a tour carry on show day?",
+  "options": [
+   "The face page",
+   "The settlement",
+   "The day sheet",
+   "The input list"
+  ],
+  "answer": 2,
+  "why": "The day sheet is the daily schedule shared with the touring party, from lobby call to load-out.",
+  "section": "advance"
+ },
+ {
+  "q": "In a versus deal, what does the artist get paid?",
+  "options": [
+   "Only a flat fee",
+   "Only a share of merch",
+   "The greater of the guarantee or a percentage of net box office",
+   "Whatever the rider costs"
+  ],
+  "answer": 2,
+  "why": "A versus deal pays whichever is higher: the guarantee or the agreed percentage.",
+  "section": "money"
+ },
+ {
+  "q": "Why does a big rider matter to the artist on a percentage deal?",
+  "options": [
+   "It doesn't",
+   "Its cost goes into the show's expenses, so it comes out of the split",
+   "The artist pays it upfront",
+   "Venues refund it"
+  ],
+  "answer": 1,
+  "why": "The promoter buys what the rider lists, but the bill counts as a show expense before the percentage is worked out.",
+  "section": "money"
+ },
+ {
+  "q": "What is an access rider?",
+  "options": [
+   "A list of backstage passes",
+   "A document setting out what an artist with a disability or long-term condition needs when booked",
+   "A rule about stage doors",
+   "A parking request"
+  ],
+  "answer": 1,
+  "why": "Access riders tell promoters and venues what an artist needs to do the show.",
+  "section": "new"
+ },
+ {
+  "q": "When did the Recording Academy release an inclusion rider for the Grammys?",
+  "options": [
+   "March 4, 2018",
+   "October 19, 2021",
+   "January 1, 2020",
+   "It never did"
+  ],
+  "answer": 1,
+  "why": "The Academy released it on October 19, 2021, for the 2022 Grammys.",
+  "section": "new"
+ },
+ {
+  "q": "What do Paradiso and the Melkweg in Amsterdam need before they can pay a performing artist?",
+  "options": [
+   "A tax ID from the agent",
+   "A copy of every performer's passport",
+   "A signed photo",
+   "Nothing"
+  ],
+  "answer": 1,
+  "why": "Both ask for passport copies; the Melkweg prints it as \"NO PASSPORT, NO PAYMENT!\"",
+  "section": "venues"
+ },
+ {
+  "q": "What is a venue's tech spec?",
+  "options": [
+   "The artist's demands",
+   "The venue's published list of its PA, consoles, power and rigging",
+   "A ticketing contract",
+   "A fire code"
+  ],
+  "answer": 1,
+  "why": "Venues publish their side of the deal, and the advance sorts out where it meets the artist's rider.",
+  "section": "venues"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Technical rider",
+  "definition": "The part of a rider that covers what the artist needs to perform: sound, lights, backline, stage, electricity and risers.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/letting-it-ride/"
+ },
+ {
+  "term": "Stage plot",
+  "definition": "A drawing of where every performer, instrument, riser and power drop sits on stage; usually the first page a production company reads.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/how-to-maximize-the-effectiveness-of-the-technical-rider/2/"
+ },
+ {
+  "term": "Input list",
+  "definition": "The numbered list of every channel the mixing desk must handle, with the source, preferred mic or DI, and stand.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/how-to-maximize-the-effectiveness-of-the-technical-rider/2/"
+ },
+ {
+  "term": "Monitor mix",
+  "definition": "A separate mix sent to a performer's wedge or in-ear system so they can hear themselves on stage.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/how-to-maximize-the-effectiveness-of-the-technical-rider/2/"
+ },
+ {
+  "term": "Fly date",
+  "definition": "A show where the band flies in and uses locally supplied gear instead of its own; Little River Band's rider points to a separate fly-date rider for those shows.",
+  "section": "tech",
+  "source_url": "https://reallittleriverband.com/wp-content/uploads/2026/02/4-LRB-Production-Rider-2026.pdf"
+ },
+ {
+  "term": "Show file",
+  "definition": "The saved settings for a digital mixing console, small enough to email, loaded onto a similar desk at each venue.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/file-based-touring-whats-in-your-mic-box/"
+ },
+ {
+  "term": "File-based touring",
+  "definition": "Touring with a console show file instead of a console, loading it onto a compatible desk at each stop.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/file-based-touring-whats-in-your-mic-box/"
+ },
+ {
+  "term": "Backline",
+  "definition": "The amps, drums, keyboards and other instruments on stage behind the performers, supplied by the band or the house.",
+  "section": "tech",
+  "source_url": "https://www.prosoundweb.com/how-to-maximize-the-effectiveness-of-the-technical-rider/3/"
+ },
+ {
+  "term": "Or equivalent",
+  "definition": "Rider wording that lets the house substitute gear of the same class, as in a vocal mic listed as SM58 or comparable.",
+  "section": "tech",
+  "source_url": "https://irp.cdn-website.com/a8549d2e/files/uploaded/Techrider_2026.pdf"
+ },
+ {
+  "term": "Three-phase power",
+  "definition": "Commercial power delivered on three phases offset by 120 degrees; in North America about 120 V per phase to ground and 208 V between phases.",
+  "section": "tech",
+  "source_url": "https://support.etcconnect.com/ETC/Getting_Started_with_ETC_and_FAQ/How_Does_Power_Get_Split_Into_Phases%3F"
+ },
+ {
+  "term": "Camlock",
+  "definition": "A heavy-duty connector used to tie touring power into a venue's service, as on Brooklyn Bowl's 200-amp three-phase camlock tie-ins.",
+  "section": "tech",
+  "source_url": "https://www.brooklynbowl.com/assets/doc/Brooklyn-Bowl-Tech-Advance-01_2022-8bf8445566.pdf"
+ },
+ {
+  "term": "Shore power",
+  "definition": "An electrical hookup where tour buses plug in while parked at the venue.",
+  "section": "tech",
+  "source_url": "https://www.themonument.live/assets/doc/Summit-Arena-Production-Guide_April24-642425b297.pdf"
+ },
+ {
+  "term": "Loaders",
+  "definition": "Stagehands called to unload and reload trucks; union rules can set the count by truck size.",
+  "section": "tech",
+  "source_url": "https://www.foxtheatre.org/assets/doc/Pg.-6-12-Stagehand-General-Conditions-dcc9a4cbb2.pdf"
+ },
+ {
+  "term": "Pro DJ Link",
+  "definition": "AlphaTheta's network for linking compatible players, mixers and rekordbox devices over LAN to share libraries and sync.",
+  "section": "dj",
+  "source_url": "https://cdn.rekordbox.com/files/20251117092919/PRODJLINK_SetupGuide_ver2_en.pdf"
+ },
+ {
+  "term": "Rotary mixer",
+  "definition": "A DJ mixer that uses rotary knobs rather than faders for channel level, descended from the Bozak and UREI club mixers.",
+  "section": "dj",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers"
+ },
+ {
+  "term": "Isolator",
+  "definition": "A master section on a DJ mixer with knobs for the low, mid and high bands of the whole mix, as on AlphaTheta's euphonia.",
+  "section": "dj",
+  "source_url": "https://alphatheta.com/en/information/meet-the-euphonia-professional-rotary-mixer/"
+ },
+ {
+  "term": "Booth monitors",
+  "definition": "Speakers in the DJ booth aimed at the DJ, with volume the DJ controls from the mixer.",
+  "section": "dj",
+  "source_url": "https://triangleagency.com/wp-content/uploads/2019/04/DVS1_TechRider_Full_2019_FESTIVAL.pdf"
+ },
+ {
+  "term": "Firmware",
+  "definition": "The software inside a CDJ or mixer; a new version can change how a player reads USB libraries.",
+  "section": "dj",
+  "source_url": "https://www.pioneerdj.com/en/news/2025/important-notice-cdj-3000-firmware-ver330/"
+ },
+ {
+  "term": "B2B (back-to-back)",
+  "definition": "A set where two or more DJs share the decks.",
+  "section": "dj",
+  "source_url": "https://www.redbull.com/us-en/b2b-dj-sets-explained"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Inclusion rider",
+  "definition": "A clause a performer adds to their own contract asking for diverse casting and hiring on the production; proposed by Stacy L. Smith in 2014 and drafted with Kalpana Kotagal and Fanshen Cox.",
+  "section": "new",
+  "source_url": "https://annenberg.usc.edu/research/why-inclusion-rider-answer-we-need-now"
+ },
+ {
+  "term": "Equity rider",
+  "definition": "Another name Stacy L. Smith used for the inclusion rider.",
+  "section": "new",
+  "source_url": "https://www.cbc.ca/radio/q/blog/what-is-an-inclusion-rider-and-why-does-frances-mcdormand-think-it-can-save-hollywood-1.4562427"
+ },
+ {
+  "term": "Green rider",
+  "definition": "A set of environmental requests, such as reusable serviceware, refillable water and bus power in place of generators, attached to or built into the tech and hospitality riders.",
+  "section": "new",
+  "source_url": "https://musicdeclares.net/assets/documents/pdfs/2018JB_GreenRider_Music_2021-08-20-232752.pdf"
+ },
+ {
+  "term": "Green Artist Rider",
+  "definition": "The open-source list of numbered sustainability clauses drawn up by Paradigm with A Greener Festival; version 5 was updated July 26, 2019.",
+  "section": "new",
+  "source_url": "https://aiforg.com/s/Paradigm_AGF_Green_Rider-1.pdf"
+ },
+ {
+  "term": "LIVE Green Clauses",
+  "definition": "Template sustainability clauses for artist booking contracts from LIVE Green, the working group of the UK trade body LIVE; an updated set came out November 18, 2026.",
+  "section": "new",
+  "source_url": "https://www.musicweek.com/live/read/live-green-launches-updated-sustainability-clauses-for-artist-booking-contracts/095500"
+ },
+ {
+  "term": "Access rider",
+  "definition": "A document in which an artist with a disability or long-term health condition sets out their access requirements when booked; the Musicians' Union publishes one, developed with disabled musicians.",
+  "section": "new",
+  "source_url": "https://completemusicupdate.com/independent-festivals-encouraged-to-embrace-mus-access-rider/"
+ },
+ {
+  "term": "Just Ask",
+  "definition": "Attitude is Everything and Independent Venue Week's campaign asking promoters to put an access question in every advance; launched nationwide January 31, 2022.",
+  "section": "new",
+  "source_url": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/Just-Ask-Guide-PDF.pdf"
+ },
+ {
+  "term": "Sober supportive area",
+  "definition": "A backstage space kept free of alcohol and other substances, which The Phoenix suggests artists request through the production advance or rider.",
+  "section": "new",
+  "source_url": "https://thephoenix.org/resources/how-to-make-your-space-more-sobersupportive-artists--musicians"
+ },
+ {
+  "term": "Keychange",
+  "definition": "A PRS Foundation program, with EU Creative Europe, that asked festivals and conferences to reach 50/50 gender balance among acts and speakers by 2022.",
+  "section": "new",
+  "source_url": "https://www.grammy.com/news/keychange-pledge-gender-equality-music-festivals-2022/"
+ },
+ {
+  "term": "House rider",
+  "definition": "A venue's own rider: the facilities, fees, rules and deadlines that apply to every visiting act, often published alongside the tech spec.",
+  "section": "venues",
+  "source_url": "https://assets.paradiso.nl/downloads/Houserider-Paradiso_March-2025.pdf"
+ },
+ {
+  "term": "Tech spec",
+  "definition": "A venue's published inventory of its stage, power, rigging, house sound and lighting, load-in and local crew; also called a tech pack or production guide.",
+  "section": "venues",
+  "source_url": "https://thirdlight.royalalberthall.com/file/26506910637"
+ },
+ {
+  "term": "Buy-out",
+  "definition": "Cash paid to the artist in place of a cooked meal; Paradiso, which has no in-house kitchen, gives artists a standard buy-out.",
+  "section": "venues",
+  "source_url": "https://assets.paradiso.nl/downloads/Houserider-Paradiso_March-2025.pdf"
+ },
+ {
+  "term": "Leq 15 min",
+  "definition": "An average sound level measured over 15 minutes, the basis for limits such as the Melkweg's 103 dB(A) at front of house.",
+  "section": "venues",
+  "source_url": "https://assets.melkweg.nl/nova-media-library-docs/MELKWEG%20MAX%20SPECS%202026-27.pdf"
+ },
+ {
+  "term": "Bus power",
+  "definition": "Mains power the venue supplies to a tour bus so it does not run its generator; Paradiso and the Melkweg both offer it and ask crews not to use generators.",
+  "section": "venues",
+  "source_url": "https://assets.paradiso.nl/downloads/Houserider-Paradiso_March-2025.pdf"
+ },
+ {
+  "term": "Hard power",
+  "definition": "Non-dimmed power circuits for moving lights and other gear; the Royal Albert Hall lists 168 hard power ways.",
+  "section": "venues",
+  "source_url": "https://thirdlight.royalalberthall.com/file/26506910637"
+ },
+ {
+  "term": "Artist tax",
+  "definition": "In the Netherlands, a tax on performers' fees; the Melkweg's house rider notes 20 percent on guarantees for artists from countries without a tax treaty.",
+  "section": "venues",
+  "source_url": "https://assets.melkweg.nl/nova-media-library-docs/MELKWEG%20MAX%20SPECS%202026-27.pdf"
+ },
+ {
+  "term": "Water-based haze",
+  "definition": "Haze made from water-based fluid; the Ryman allows only water-based hazers and bans oil-based machines.",
+  "section": "venues",
+  "source_url": "https://ryman.com/assets/doc/RymanTechPacket_2024-6278a0031a.pdf"
+ }
+]

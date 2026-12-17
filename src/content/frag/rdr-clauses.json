@@ -1,0 +1,170 @@
+[
+ {
+  "name": "Incorporation",
+  "part": "business",
+  "what": "States that the rider is part of the performance agreement it is attached to.",
+  "example": "This rider is made part and parcel of the attached performance agreement.",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Precedence",
+  "part": "business",
+  "what": "Says the artist's contract and rider win over any conflicting terms, such as a venue's own paperwork.",
+  "example": "the terms contained within the contract and Artist's Rider shall prevail over all others",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Billing",
+  "part": "business",
+  "what": "How the act is named and ranked in advertising and on the bill.",
+  "example": "sole star billing",
+  "source_url": "https://www.rrauction.com/auctions/lot-detail/li/348624906920643/cat/675/SortOrder/hp"
+ },
+ {
+  "name": "Merchandise",
+  "part": "business",
+  "what": "Who may sell merch at the show and on what terms; hall fees often sit here.",
+  "example": "Artist shall have the exclusive right to sell merchandise at the Engagement",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Recording and broadcast",
+  "part": "business",
+  "what": "Bars the buyer from recording, filming or streaming the show without permission.",
+  "example": "Purchaser shall not and shall not authorize any third party to record, broadcast, live stream, televise",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Force majeure",
+  "part": "business",
+  "what": "Defines which events beyond anyone's control excuse a cancellation, and which do not.",
+  "example": "inclement weather shall not be deemed a Force Majeure Event",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Confidentiality",
+  "part": "business",
+  "what": "Requires the buyer to keep the contract and rider terms private.",
+  "example": "shall be held in the strictest of confidence",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Settlement",
+  "part": "business",
+  "what": "How and to whom the balance of the fee is paid after the show.",
+  "example": "The balance due after the Engagement shall be paid by Purchaser to Artist's Tour Manager",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Guest list",
+  "part": "hospitality",
+  "what": "Number of complimentary tickets the artist gets for each show.",
+  "example": "Artist will be allowed a guest list for each performance of at least THIRTY (30) guests/tickets",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Dressing rooms",
+  "part": "hospitality",
+  "what": "Size, privacy, security and furnishing of the rooms backstage.",
+  "example": "comfortable, secure, and private locking dressing rooms with power points",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Hot meal",
+  "part": "hospitality",
+  "what": "A cooked meal for band and crew, with time and headcount.",
+  "example": "3 HOURS BEFORE SHOWTIME HOT MEALS, SEATING/TABLES & CHAIRS FOR 12 SERVED BACKSTAGE.",
+  "source_url": "https://paradiseartists.com/wp-content/uploads/2024/03/vocr-rider.pdf"
+ },
+ {
+  "name": "Munchies",
+  "part": "hospitality",
+  "what": "Snacks and drinks to be set out in the dressing room.",
+  "example": "M & M's (WARNING: ABSOLUTELY NO BROWN ONES)",
+  "source_url": "https://www.thesmokinggun.com/backstage/hall-fame/van-halen-82"
+ },
+ {
+  "name": "Per advance",
+  "part": "hospitality",
+  "what": "Marks an item as unconfirmed until agreed during the advance.",
+  "example": "Hot meal for 10 (vegetarian options included) per advance",
+  "source_url": "https://www.ticketfairy.com/blog/understanding-festival-talent-riders-hospitality-and-technical-requirements"
+ },
+ {
+  "name": "Hospitality cost",
+  "part": "hospitality",
+  "what": "Says how rider spending is charged against the show's budget.",
+  "example": "All hospitality items are to be charged to the performance budget at real cost.",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Hotel",
+  "part": "travel",
+  "what": "Number and type of rooms and nights the buyer books.",
+  "example": "1 Suite and 10 King Rooms for 2 nights.",
+  "source_url": "https://paradiseartists.com/wp-content/uploads/2024/03/vocr-rider.pdf"
+ },
+ {
+  "name": "Ground transport",
+  "part": "travel",
+  "what": "Local transport for people and luggage, and whether cash buyouts are allowed.",
+  "example": "Transfers by taxi or ground transportation buyouts will not be accepted.",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Air travel",
+  "part": "travel",
+  "what": "Flights the buyer pays for, with count and origin.",
+  "example": "Purchaser will provide up to eighteen (18) round-trip air tickets from Portland, OR",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Security",
+  "part": "security",
+  "what": "Staffing the buyer must provide to protect the artist, stage and audience.",
+  "example": "Purchaser will provide and pay for an adequate number of sober, able-bodied",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Insurance",
+  "part": "security",
+  "what": "Liability cover required, often from both sides; venue riders set their own minimums.",
+  "example": "$1,000,000 per occurrence and $2,000,000 aggregate",
+  "source_url": "https://WWW.BGSU.EDU/content/dam/BGSU/Risk-Management/documents/policies-and-procedures/Rider-to-BGSU-Performing-Artist-contracts-020818.pdf"
+ },
+ {
+  "name": "Stage",
+  "part": "tech",
+  "what": "Minimum stage size and build quality.",
+  "example": "a safe, well-braced, raised and level stage no less than 24' deep",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "Backline",
+  "part": "tech",
+  "what": "Instruments and amps the buyer supplies, often with no substitutes allowed.",
+  "example": "No substitutions please - all gear/brand types are specific and necessary!",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "name": "DJ equipment",
+  "part": "tech",
+  "what": "Exact players, turntables and mixer for the booth.",
+  "example": "1x Allen&Heath Xone 92 STRICTLY NO OTHERS",
+  "source_url": "https://triangleagency.com/wp-content/uploads/2016/04/dvs1_techrider.pdf"
+ },
+ {
+  "name": "Booth monitors and power",
+  "part": "tech",
+  "what": "Monitor speakers for the performer and where their power comes from.",
+  "example": "Monitor power must be derived from other source than that of the house system",
+  "source_url": "https://triangleagency.com/wp-content/uploads/2016/04/dvs1_techrider.pdf"
+ },
+ {
+  "name": "Set-up and soundcheck time",
+  "part": "tech",
+  "what": "How long the act needs on stage before doors.",
+  "example": "Artist requires at least three (3) hours for set up",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ }
+]

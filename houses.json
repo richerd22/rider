@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Paradiso",
+  "place": "Amsterdam, Netherlands",
+  "capacity": "Main Hall 1,500 standing, 650 seated or 950 half seated",
+  "house": "No in-house kitchen, so artists get a standard buy-out; max 103 LAeq at FOH; bus power offered, bus generators not to be used; confetti only by agreement; passport copies needed for payment.",
+  "source_url": "https://assets.paradiso.nl/downloads/Houserider-Paradiso_March-2025.pdf"
+ },
+ {
+  "name": "Melkweg (Max)",
+  "place": "Amsterdam, Netherlands",
+  "capacity": "Up to 1,250 visitors, depending on layout",
+  "house": "L-Acoustics K2 PA and Soundcraft Vi7000; DJ stock including CDJ-3000s and Technics SL 1200 Mk2s; 103 dB(A) Leq 15 min set by Dutch law; no CO2, sparklers, pyro or drones; refill water points in every dressing room.",
+  "source_url": "https://assets.melkweg.nl/nova-media-library-docs/MELKWEG%20MAX%20SPECS%202026-27.pdf"
+ },
+ {
+  "name": "AFAS Live",
+  "place": "Amsterdam, Netherlands",
+  "capacity": "Black Box up to 6,000 standing and 4,000 seated",
+  "house": "Standard concert stage up to 18 x 12 m; 103 dB(A) Leq 15 min with a dB meter monitored at FOH; layout plans approved four weeks before build; Catering Rider bans cooking on gas and open flames.",
+  "source_url": "https://www.afaslive.nl/download/6138341"
+ },
+ {
+  "name": "Royal Albert Hall",
+  "place": "London, UK",
+  "capacity": "See venue",
+  "house": "d&b V-Series PA, DiGiCo SD7 or SD10 at FOH; basic motor rig at no extra cost; no food or drink on stage, lidded water only; sound must stop at once when the emergency beacon lights.",
+  "source_url": "https://thirdlight.royalalberthall.com/file/26506910637"
+ },
+ {
+  "name": "Barbican Hall",
+  "place": "London, UK",
+  "capacity": "1,946 maximum",
+  "house": "Promoter notes with hire and technical packages; FOH desk takes 51 stalls seats off sale; evening shows finish by 10:30 PM; artists asked to bring and refill reusable bottles; no commission on merch.",
+  "source_url": "https://www.barbican.org.uk/sites/default/files/documents/2025-06/Barbican%20Hall%20Promoter%20Notes%20252627.pdf"
+ },
+ {
+  "name": "Royal Festival Hall",
+  "place": "London, UK",
+  "capacity": "Fixed raked theater seating for 2,500",
+  "house": "Power of 3 x 400A three phase; standard rig of generic lanterns and moving heads; two technicians and a production manager included in hire.",
+  "source_url": "https://bynder.southbankcentre.co.uk/m/1f0bb69e72e365f9/original/Royal-Festival-Hall-factsheet.pdf"
+ },
+ {
+  "name": "Troxy",
+  "place": "London, UK",
+  "capacity": "See venue",
+  "house": "JBL VTX A12 main PA; GrandMA3 light; DJ setup with CDJ-3000, CDJ-2000, DJM-A9 and DJM-900.",
+  "source_url": "https://troxy.co.uk/wp-content/uploads/2024/02/Troxy_TechSpecs_v1_2024.pdf"
+ },
+ {
+  "name": "SWG3",
+  "place": "Glasgow, UK",
+  "capacity": "See venue",
+  "house": "Opens with an environmental policy; d&b V-Series PA in Galvanizers; 100 dBA over 15 min at FOH; confetti cleanup £250 plus VAT; no merch concession fee.",
+  "source_url": "https://swg3.tv/media/z2wbzjtx/production-spec-swg3-aug25.pdf"
+ },
+ {
+  "name": "Théâtre du Châtelet",
+  "place": "Paris, France",
+  "capacity": "2,038 seats maximum",
+  "house": "Italian-style theater with a fire curtain; 30 chain hoists of 500 kg on rails; ETC EOS Ti lighting control; wardrobe laundry on site.",
+  "source_url": "https://www.chatelet.com/app/uploads/2022/07/CHATELET_Technical-Rider-V2022.pdf"
+ },
+ {
+  "name": "Sydney Opera House, Concert Hall",
+  "place": "Sydney, Australia",
+  "capacity": "Up to 2,654 in the round",
+  "house": "Grand Organ the venue believes is the world's largest mechanical action organ; no haze while the organ is in use and no oil-based machines; SSL Live L650 at FOH and d&b PA.",
+  "source_url": "https://www.sydneyoperahouse.com/sites/default/files/collaborodam_assets/SOHVenueTechnicalSpecifications_ConcertHall202401.pdf"
+ },
+ {
+  "name": "Ryman Auditorium",
+  "place": "Nashville, USA",
+  "capacity": "See venue",
+  "house": "Museum by day, soundchecks after 4 PM; no pyro, confetti, glitter, candles or incense; water-based haze only; Yamaha Rivage PM5 at FOH and monitors.",
+  "source_url": "https://ryman.com/assets/doc/RymanTechPacket_2024-6278a0031a.pdf"
+ },
+ {
+  "name": "Madison Square Garden",
+  "place": "New York, USA",
+  "capacity": "19,500 (prior to production kills)",
+  "house": "In-house lighting and AV rental packages including the GardenVision screen; in-house catering with food and drink buyout options.",
+  "source_url": "https://prod-cms.msg.com/wp-content/uploads/2025/01/Special-Events-Venue-Offerings-2025.pdf"
+ },
+ {
+  "name": "Massey Hall",
+  "place": "Toronto, Canada",
+  "capacity": "See venue",
+  "house": "Fixed plaster-shell concert hall, built 1894 and renovated 2021, with no wings or proscenium; IATSE Local 58 and 822 crews; no open flame or pyro; d&b J system.",
+  "source_url": "https://res.cloudinary.com/mhrth/image/upload/v1715778706/MH_Tech_Info_qkbyum.pdf"
+ },
+ {
+  "name": "Scotiabank Arena",
+  "place": "Toronto, Canada",
+  "capacity": "Concert configurations from 8,000-10,500 to 17,000-19,000 in the round",
+  "house": "IATSE stagehands and riggers; rigging plot advanced before the show; confetti only with written approval and a $4,000 cleaning fee, never Mylar.",
+  "source_url": "https://www.scotiabankarena.com/assets/doc/Scotiabank-Arena-Venue-Rental-Technical-Guide-848dc525e4.pdf"
+ },
+ {
+  "name": "Olympia de Montréal",
+  "place": "Montréal, Canada",
+  "capacity": "See venue",
+  "house": "Bilingual technical rider; sound limits of 105 dBA and 115 dBC under city regulation; Midas M32 monitor console.",
+  "source_url": "https://www.olympiamontreal.com/wp-content/uploads/2019/10/olympia-de-montreal-fiche-technique-technical-rider-jan-2019.pdf"
+ }
+]

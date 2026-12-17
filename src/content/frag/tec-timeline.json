@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1972",
+  "label": "Technics SL-1200 debuts",
+  "detail": "Technics dates the SL-1200 series to 1972.",
+  "source_url": "https://www.technics.com/global/home/technics-dj/history.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1977",
+  "label": "First crossfader console",
+  "detail": "The Citronic SMP101, released to the British market, was the first commercially available console with a crossfader.",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1979",
+  "label": "SL-1200MK2",
+  "detail": "The SL-1200MK2 launched and quickly won over club DJs.",
+  "source_url": "https://www.technics.com/global/home/technics-dj/history.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1983",
+  "label": "UREI 1620",
+  "detail": "The UREI 1620 rotary mixer was released and took over as the de facto standard for house DJs.",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2001",
+  "label": "CDJ-1000",
+  "detail": "Pioneer's CDJ-1000 brought vinyl-style control to a CD player.",
+  "source_url": "https://mixmag.net/read/how-pioneer-changed-djing-10-innovations-from-japanese-giant-",
+  "era": "2000-now"
+ },
+ {
+  "date": "2003",
+  "label": "Xone:92",
+  "detail": "Allen & Heath released the analogue Xone:92 club mixer.",
+  "source_url": "https://mixmag.net/feature/allen-heaths-xone-96-mixer-delivers-space-shaking-analogue-sound",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009",
+  "label": "CDJ-2000",
+  "detail": "The CDJ-2000 used USB to shrink the record bag \"to pocket size.\"",
+  "source_url": "https://mixmag.net/read/how-pioneer-changed-djing-10-innovations-from-japanese-giant-",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-08-05",
+  "label": "File-based touring",
+  "detail": "ProSoundWeb lays out how engineers tour with a show file instead of a console.",
+  "source_url": "https://www.prosoundweb.com/file-based-touring-whats-in-your-mic-box/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-09-10",
+  "label": "CDJ-3000",
+  "detail": "Pioneer DJ announced the CDJ-3000 with a 9-inch touchscreen.",
+  "source_url": "https://www.pioneerdj.com/en/news/2020/cdj-3000-professional-dj-multi-player/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-02-28",
+  "label": "DJM-A9",
+  "detail": "Pioneer DJ launched the DJM-A9 as successor to the DJM-900NXS2.",
+  "source_url": "https://www.pioneerdj.com/en-us/news/2023/djm-a9-4-channel-professional-dj-mixer/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-09-09",
+  "label": "CDJ-3000X",
+  "detail": "AlphaTheta announced the CDJ-3000X with Wi-Fi and a 10.1-inch touchscreen.",
+  "source_url": "https://alphatheta.com/en/information/alphathetas-next-generation-professional-dj-player-cdj-3000x/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-11-04",
+  "label": "Firmware rollout paused",
+  "detail": "Pioneer DJ suspended CDJ-3000 firmware Ver.3.30 after reports of playlists not displaying.",
+  "source_url": "https://www.pioneerdj.com/en/news/2025/important-notice-cdj-3000-firmware-ver330/",
+  "era": "2000-now"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Rider",
+  "definition": "The part of a performance contract listing what the artist needs to perform, attached behind the face page.",
+  "section": "basics",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "Face page",
+  "definition": "The front of a performance contract: time, date, place, length of show, billing, fee and payment schedule.",
+  "section": "basics",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "Technical rider",
+  "definition": "The section covering sound, lighting, staging, backline and other production needs.",
+  "section": "basics",
+  "source_url": "https://www.soundonsound.com/glossary/rider"
+ },
+ {
+  "term": "Hospitality rider",
+  "definition": "The section covering non-technical needs such as food, drink, dressing rooms and guest tickets.",
+  "section": "basics",
+  "source_url": "https://www.musicnsw.com/resources/hospitality-rider-template"
+ },
+ {
+  "term": "Production rider",
+  "definition": "MusicNSW's term for the technical side of a rider: sound, lighting and stage gear.",
+  "section": "basics",
+  "source_url": "https://www.musicnsw.com/resources/hospitality-rider-template"
+ },
+ {
+  "term": "Merchandise rider",
+  "definition": "Terms covering merch space, stands and sales.",
+  "section": "basics",
+  "source_url": "https://www.soundonsound.com/glossary/rider"
+ },
+ {
+  "term": "Purchaser",
+  "definition": "The contract's name for the buyer of the show, usually the promoter or venue.",
+  "section": "basics",
+  "source_url": "https://us.sagepub.com/sites/default/files/upm-assets/101854_book_item_101854.pdf"
+ },
+ {
+  "term": "Per advance",
+  "definition": "A rider item that is not guaranteed until agreed in the pre-show advance.",
+  "section": "basics",
+  "source_url": "https://www.ticketfairy.com/blog/understanding-festival-talent-riders-hospitality-and-technical-requirements"
+ },
+ {
+  "term": "Buyout",
+  "definition": "Cash paid in place of a rider item, such as a per-head meal buyout when no catering is on site.",
+  "section": "basics",
+  "source_url": "https://www.ticketfairy.com/blog/understanding-festival-talent-riders-hospitality-and-technical-requirements"
+ },
+ {
+  "term": "Line check",
+  "definition": "David Lee Roth's phrase for re-checking the entire production, which his crew did if a brown M&M turned up.",
+  "section": "basics",
+  "source_url": "https://www.smithsonianmag.com/arts-culture/why-did-van-halen-demand-concert-venues-remove-brown-mms-from-the-menu-180982570/"
+ },
+ {
+  "term": "Input list",
+  "definition": "A numbered list of every channel the act needs at the mixing desk, with notes such as DI boxes.",
+  "section": "basics",
+  "source_url": "https://students.leedsconservatoire.ac.uk/?p=3334"
+ },
+ {
+  "term": "Stage layout",
+  "definition": "A drawing of who and what stands where on stage, with performers' names so engineers can use them.",
+  "section": "basics",
+  "source_url": "https://students.leedsconservatoire.ac.uk/?p=3334"
+ },
+ {
+  "term": "Tech pack",
+  "definition": "A venue's own technical specification: load-in, stage size, power, rigging and contacts.",
+  "section": "basics",
+  "source_url": "https://plsn.com/?p=367688"
+ },
+ {
+  "term": "Day sheet",
+  "definition": "The schedule a tour builds for each show day, now often in touring software.",
+  "section": "basics",
+  "source_url": "https://www.hypebot.com/master-tour-putting-tour-managers-in-the-data-drivers-seat/"
+ },
+ {
+  "term": "Settlement",
+  "definition": "Paying out the balance of the artist's fee after the show.",
+  "section": "basics",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "term": "Force majeure",
+  "definition": "Events beyond either side's control that can excuse cancellation, as the contract defines them.",
+  "section": "basics",
+  "source_url": "https://pinkmartini.com/wp-content/uploads/2023/12/2024-CONTRACT-RIDER-v231130.pdf"
+ },
+ {
+  "term": "Shore power",
+  "definition": "A mains hookup for a tour bus parked at the venue.",
+  "section": "basics",
+  "source_url": "https://static.bandonthewall.org/app/uploads/2025/01/BOTW_ProductionInfo_2025.pdf"
+ },
+ {
+  "term": "Standard terms",
+  "definition": "A festival's or venue's own contract conditions, used to override agency terms and riders.",
+  "section": "basics",
+  "source_url": "https://www.festivalinsights.com/2015/04/uncertain-terms-protecting-festival-ambiguity-artist-riders/"
+ }
+]

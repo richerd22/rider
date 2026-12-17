@@ -1,0 +1,51 @@
+# The Rider: what's really in an artist rider - tech riders, hospitality riders, DJ booth specs, the brown M&Ms and famous requests
+
+> An independent, cited field guide to the artist rider: what a rider is, Van Halen's brown M&Ms, tech riders and stage plots, DJ booth specs, hospitality and green rooms, advancing a show, who pays, famous requests, and the new inclusion and sustainability riders.
+
+Independent cited field guide, 24,316 words, 213 sources, updated December 2026. Independent. Not affiliated with any artist, agency, promoter, venue or brand. General information, not legal advice. General information, not legal advice.
+
+## Sections
+- [What a rider is](https://rider.cold.fyi/basics/): A rider is the part of a performance contract where the artist spells out everything needed to do the show, from the mixing desk and the stage size to the dressing room, the meal and the guest list. The front of the contract, often called the face page, carries the date, the venue, the set length and the money; the rider is attached behind it and can run from seven lines to dozens of pages. Agents send it, promoters and venues fulfill it, and talent buyers go through it line by line with the tour manager.
+- [Brown M&Ms and the history of the rider](https://rider.cold.fyi/history/): Riders began as short, practical lists about money, sound and lights, and grew into thick documents in the 1970s and 1980s as arena tours hauled bigger productions and artists added personal requests on top. Van Halen's "no brown M&M's" line is the famous result: David Lee Roth said it was a tripwire to show whether a promoter had read the technical pages. The Smoking Gun turned riders into public reading from the late 1990s, and today much of the same information moves through touring software.
+- [The tech rider](https://rider.cold.fyi/tech/): The tech rider tells the local crew how to build the show: the stage plot, the input list, the monitor mixes, the desks, the PA, the power, the stage, the lights and the people needed to carry it all in. Sound companies price the job from it, and promoters use it to see whether the show is affordable before anyone signs. The engineers who write about riders all want the same thing - a document that is current, short and exact about what the band brings and what the house supplies.
+- [DJ riders and the booth](https://rider.cold.fyi/dj/): A DJ rider is a [tech rider](/tech/) for one table: the players, the mixer, how they're networked, the booth monitors, the height of the table and what's allowed near it. Published club riders lean on Pioneer DJ and AlphaTheta CDJs, the brand's club media players, linked by network cable, plus one named mixer: a Pioneer DJM, an Allen & Heath Xone or a rotary. Some add a line about firmware. The details shift by genre and by artist, and some riders shut the door on substitutes in capitals: "STRICTLY NO OTHERS."
+- [The hospitality rider](https://rider.cold.fyi/hospitality/): The hospitality rider is the part of the contract that covers everything offstage: dressing rooms, meals, drinks, towels, guest lists, hotels and rides. The promoter or venue supplies it, and at a club it can be a few lines and a $250 budget, while a stadium tour travels with its own kitchen and a crew of chefs. Most of it is about feeding and housing people who will spend 18 hours in a building that is not theirs.
+- [Advancing a show](https://rider.cold.fyi/advance/): Advancing is the run of calls and emails between the touring party and the promoter and venue before the trucks arrive, so that the rider has been read, the times are agreed and the surprises happen on paper. The tour manager advances hospitality, travel, schedule and money; the production manager advances the technical side. It ends in two documents: the day sheet everyone carries on show day, and the settlement the tour manager signs at the end of the night.
+- [Who pays for the rider](https://rider.cold.fyi/money/): The promoter or venue buys what the rider lists, but the bill goes into the show's expenses, so on any deal with a percentage the artist ends up helping pay for it. Hospitality is a fixed cost: it does not shrink when the room is half empty. Promoters ask to see the rider before making an offer, and small venues are told to haggle. Buyouts, budgets and crossed-out lines are how both sides keep it in proportion. General information only, not financial or legal advice.
+- [Famous rider requests](https://rider.cold.fyi/famous/): Most famous rider requests come from a few hundred real documents that leaked, got posted by The Smoking Gun, or were shared by the artists themselves. Read whole, the strange lines turn into tour managers' jokes, throat care, sponsor rules, allergies or plain taste. A handful of the most repeated stories were denied or never confirmed.
+- [Inclusion, green and access riders](https://rider.cold.fyi/new/): The rider started as a list of what an artist needs to get through the day, and since about 2014 it has also become a way to ask for things beyond the dressing room: diverse hiring, lower emissions, step-free stages, a sober place to wait. Most of these newer riders are templates from researchers, campaigns and trade bodies, written for artists to adapt and drop into the paperwork they already send.
+- [How venues answer: tech specs and house riders](https://rider.cold.fyi/venues/): Venues publish their own side of the deal: a tech spec listing the house PA, consoles, power and rigging, and a house rider setting out what the room provides, what it charges for and what it will not allow. Read together with the artist's rider, they show where the two lists meet, and the gaps are what [the advance](/advance/) is for.
+
+## Tools and data
+- Famous rider requests: what artists really asked for, and why: https://rider.cold.fyi/requests/ (data https://rider.cold.fyi/requests.json)
+- Gear riders ask for: CDJs, mixers, consoles, mics and backline: https://rider.cold.fyi/gear/ (data https://rider.cold.fyi/gear.json)
+- What's in a rider: common sections and clauses, explained: https://rider.cold.fyi/clauses/ (data https://rider.cold.fyi/clauses.json)
+- Venue tech specs: what well-known venues publish for artists: https://rider.cold.fyi/houses/ (data https://rider.cold.fyi/houses.json)
+- https://rider.cold.fyi/sections.json, https://rider.cold.fyi/sources.json, https://rider.cold.fyi/timeline.json
+- Everything on one page: https://rider.cold.fyi/all/
+
+## Sister guides
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag
