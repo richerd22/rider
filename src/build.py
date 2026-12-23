@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -426,7 +427,7 @@ def hub():
 <p class="dek">The pages stapled to the back of the contract: the stage plot, the input list, the decks, the towels, the hot meal, and the line about the candy. What a rider is, why Van Halen banned brown M&amp;Ms, what goes in a tech and a DJ rider, who pays for the green room, what artists really asked for, and the new riders about inclusion, the planet and access.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Read the rider</a><a href="/requests/">Famous requests</a><a href="/clauses/">The clauses</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
