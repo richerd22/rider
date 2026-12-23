@@ -294,7 +294,7 @@ WORDS = sum(s["words"] for s in sections) + len(re.sub(r"<[^>]+>", " ", lede_htm
 # ------------------------------------------------------------ shell
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
 JS = open(os.path.join(HERE, "app.js"), encoding="utf-8").read()
-FONTS = [('Special Elite', 400, 'normal', 'special-elite-latin-400-normal'), ('Courier Prime', 700, 'normal', 'courier-prime-latin-700-normal')]
+FONTS = [('Special Elite', 400, 'normal', 'special-elite-latin-400-normal'), ('Courier Prime', 700, 'normal', 'courier-prime-latin-700-normal'), ('Source Serif 4', 400, 'normal', 'source-serif-4-latin-400-normal'), ('Source Serif 4', 400, 'italic', 'source-serif-4-latin-400-italic'), ('Source Serif 4', 600, 'normal', 'source-serif-4-latin-600-normal'), ('IBM Plex Mono', 400, 'normal', 'ibm-plex-mono-latin-400-normal'), ('IBM Plex Mono', 600, 'normal', 'ibm-plex-mono-latin-600-normal')]
 FONT_CSS = "".join(f"@font-face{{font-family:'{f}';font-style:{st};font-weight:{w};font-display:swap;src:url(/fonts/{fn}.woff2) format('woff2')}}" for f, w, st, fn in FONTS)
 STAMP = datetime.date.fromisoformat(os.environ.get("RIDER_UPDATED", PUBLISHED))
 UPDATED = STAMP.strftime("%B %Y")
@@ -338,7 +338,7 @@ SISTERS = [("library", "The Library", "how library music works"), ("hold", "The 
 def foot():
     sis = "".join(f'<li><a href="https://{h}.cold.fyi/">{E(n)}</a> <span>- {E(d)}</span></li>' for h, n, d in SISTERS)
     return f"""<footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis">{sis}</ul>
-<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any artist, agency, promoter, venue or brand named here. General information, not legal advice. General information, not legal advice.
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any artist, agency, promoter, venue or brand named here. General information, not legal advice.
 <a href="/corrections/">Corrections</a> · <a href="/sources/">All {len(nsrc)} sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=rider.cold.fyi">hello@thirdpolararch.com</a></p></div></footer>
 <script>{JS}</script></body></html>
 """
@@ -476,7 +476,7 @@ def main():
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{STAMP.isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     llms = [f"# {seo.get('title', NAME)}", "", f"> {seo.get('description', '')}", "",
-            f"Independent cited field guide, {WORDS:,} words, {len(nsrc)} sources, updated {UPDATED}. Independent. Not affiliated with any artist, agency, promoter, venue or brand. General information, not legal advice. General information, not legal advice.", "", "## Sections"]
+            f"Independent cited field guide, {WORDS:,} words, {len(nsrc)} sources, updated {UPDATED}. Independent. Not affiliated with any artist, agency, promoter, venue or brand. General information, not legal advice.", "", "## Sections"]
     llms += [f"- [{s['title']}]({SITE}/{s['slug']}/): {s['short']}" for s in sections]
     llms += ["", "## Tools and data", *[f"- {d['title']}: {SITE}/{d['slug']}/ (data {SITE}/{d['key']}.json)" for d in DATASETS if d["rows"]],
              f"- {SITE}/sections.json, {SITE}/sources.json, {SITE}/timeline.json", f"- Everything on one page: {SITE}/all/", "",
