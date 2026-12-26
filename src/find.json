@@ -1,0 +1,98 @@
+{
+ "name": "The Rider",
+ "titles": {
+  "basics": "What a rider is, who writes it and who reads it",
+  "clauses": "Rider clauses explained: common sections and what they mean",
+  "hospitality": "The hospitality rider: dressing rooms, catering, guest lists",
+  "new": "Inclusion riders, green riders and access riders",
+  "venues": "Venue tech specs and house riders",
+  "money": "Who pays for an artist's rider, and what it costs",
+  "history": "Why Van Halen banned brown M&M's, and rider history",
+  "tech": "The technical rider: stage plots, input lists, power",
+  "dj": "DJ riders: CDJs, mixers, monitors and the booth",
+  "famous": "Famous rider requests: real, joke and myth"
+ },
+ "noticed": [
+  [
+   "No brown ones",
+   "/history/#why-did-van-halen-ban-brown-m-amp-m-s"
+  ],
+  [
+   "Forty towels?",
+   "/hospitality/#why-do-riders-ask-for-towels-water-and-other-small-things"
+  ],
+  [
+   "The deli tray came home with me",
+   "/hospitality/#what-happens-to-the-leftover-rider-food"
+  ],
+  [
+   "They named one exact mixer",
+   "/dj/#why-do-djs-name-one-specific-mixer"
+  ],
+  [
+   "He wants a puppy",
+   "/famous/#which-famous-riders-were-jokes-or-tests"
+  ],
+  [
+   "Is this a contract?",
+   "/basics/#is-a-rider-legally-binding"
+  ],
+  [
+   "The club can't do half of this",
+   "/venues/#how-do-small-venues-cope-with-big-riders"
+  ],
+  [
+   "It comes out of our fee?",
+   "/money/#does-the-rider-come-out-of-the-band-s-fee"
+  ],
+  [
+   "Frances McDormand said two words",
+   "/new/#what-did-frances-mcdormand-mean-by-inclusion-rider"
+  ],
+  [
+   "The booth monitors are in the wrong place",
+   "/dj/#where-should-the-booth-monitors-go-and-who-controls-them"
+  ],
+  [
+   "I heard she only wants white flowers",
+   "/famous/#what-do-riders-say-about-the-dressing-room-itself"
+  ],
+  [
+   "Who gets on the list?",
+   "/hospitality/#how-do-guest-lists-and-backstage-passes-work"
+  ]
+ ],
+ "headings": {
+  "venues": {
+   "what-do-venues-ban": "What do venues ban in their house riders?",
+   "what-do-venues-charge-for-beyond-the-hire": "What do venues charge for beyond the hire fee?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "tech": [
+   {
+    "at": "what-goes-in-the-monitor-section-wedges-mixes-or-in-ears",
+    "name": "The Mic",
+    "url": "https://mic.cold.fyi/stage/#why-do-sound-engineers-say-check-one-two",
+    "text": "Why do sound engineers say \"check, one two\"?"
+   }
+  ],
+  "history": [
+   {
+    "at": "why-did-van-halen-ban-brown-m-amp-m-s",
+    "name": "The Run",
+    "url": "https://run.cold.fyi/riders/#why-did-van-halen-ban-brown-m-amp-ms",
+    "text": "Why did Van Halen ban brown M&Ms?"
+   }
+  ],
+  "dj": [
+   {
+    "at": "what-does-a-standard-dj-booth-spec-look-like",
+    "name": "The Click",
+    "url": "https://click.cold.fyi/dj/#how-does-dj-gear-find-the-beat",
+    "text": "How does DJ gear find the beat?"
+   }
+  ]
+ }
+}
